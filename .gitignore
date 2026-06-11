@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.png
+.DS_Store
+.claude/
+kronos_repo/
+truyen/
